@@ -19,7 +19,7 @@
 
 Stay locked out no more! Built with Python, our Zip Password Cracker is dedicated to ethically recover lost or forgotten passwords of ZIP files. The tool not only underpins the significance of robust password practices but also accentuates the essentials of cybersecurity awareness.
 
-~ By Oblivion Forgotten, an Ethical Hacker
+~ By Kapteeni Sudenpentu, an Ethical Hacker
 
 ## Features
 
@@ -80,7 +80,7 @@ Remember, as Spider-Man's Uncle Ben once said, "With great power comes great res
 Looking forward to seeing you soon!
 
 Best regards,
-Oblivion Forgotten - An Ethical Hacker, promoting responsible and ethical hacking.
+Kapteeni Sudenpentu - An Ethical Hacker, promoting responsible and ethical hacking.
 
 
 PD: This file and comments were made with AI so I have to study and work. On my free time I was with the code and then I used AI to comment it and also do the README.md file.
