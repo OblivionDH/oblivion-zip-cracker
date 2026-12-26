@@ -37,7 +37,7 @@ Our Zip Password Cracker brings to the table a multitude of password regeneratio
 
 ## Usage Instructions
 
-1. **Picking Up GitHub Code**: Clone our GitHub repository directly by entering the following in your terminal: `git clone https://github.com/ivanbg2004/oblivion-zip-cracker.git` and `cd oblivion-zip-cracker`.
+1. **Picking Up GitHub Code**: Clone our GitHub repository directly by entering the following in your terminal: `git clone https://github.com/OblivionDH/oblivion-zip-cracker.git` and `cd oblivion-zip-cracker`.
 
 2. **Installation**: For Python package requirements, refer to the 'Installation' section below.
 
